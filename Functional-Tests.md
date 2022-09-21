@@ -1,5 +1,3 @@
-# Functional Tests
-
 The `testdata/` directory in the repo has some minimal test data, but for a more-thorough test, the tools really need to be tested on an actual Obsidian repository with real-world notes in it.
 
 This page is just some commands that I've used (which can be a starting point for others).
